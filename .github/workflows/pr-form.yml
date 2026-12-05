@@ -1,0 +1,14 @@
+name: PR form
+
+# Runs the organization's advisory pull request form check. Its rules and
+# its one switch live in Great-Falls-Tool-Bus/.github. It needs no token.
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions: {}
+
+jobs:
+  pr-form:
+    uses: Great-Falls-Tool-Bus/.github/.github/workflows/pr-form.yml@main
